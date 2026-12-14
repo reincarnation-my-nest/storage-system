@@ -1,0 +1,28 @@
+{
+  "name": "@astro-mc/storage-helper",
+  "version": "1.0.0",
+  "description": "Typed storage wrapper with driver abstraction and in-memory caching for Minecraft Bedrock Script API",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build"
+  },
+  "peerDependencies": {
+    "@minecraft/server": "*",
+    "@minecraft/server-net": "*"
+  },
+  "peerDependenciesMeta": {
+    "@minecraft/server-net": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "@minecraft/server": "beta",
+    "@minecraft/server-net": "beta",
+    "typescript": "^5.0.0"
+  }
+}
